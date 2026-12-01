@@ -70,7 +70,8 @@ def build_regional_completion_chart(
         fig,
         title=f"Taxa de Conclusão de Ciclo por Região ({period_label})",
         subtitle="Azul escuro indica regiões acima da média nacional no período",
-        height=380,
+        height=400,
+        top_margin=115,
     )
 
 
@@ -140,5 +141,6 @@ def build_regional_academic_index_chart(
         fig,
         title=f"Índice de Eficiência Acadêmica por Região ({period_label})",
         subtitle="Relação entre concluintes e o total de desfechos definitivos (concluintes + evadidos)",
-        height=380,
+        height=400,
+        top_margin=115,
     )

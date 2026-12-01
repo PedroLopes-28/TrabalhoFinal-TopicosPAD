@@ -20,7 +20,7 @@ def _build_single_ranking_bar(
     """Cria gráfico de barras horizontais ordenado para ranking de instituições."""
     fig = go.Figure()
     if df.empty:
-        return apply_pnp_theme(fig, title, subtitle, height=360)
+        return apply_pnp_theme(fig, title, subtitle, height=390, top_margin=115)
 
     ordered = df.sort_values("conclusao_ciclo_pct", ascending=ascending_plot).reset_index(drop=True)
     labels = [format_pct(float(v)) for v in ordered["conclusao_ciclo_pct"]]
@@ -68,7 +68,7 @@ def _build_single_ranking_bar(
     fig.update_xaxes(range=[0, 105], ticksuffix="%", title_text="Taxa de Conclusão de Ciclo (%)")
     fig.update_yaxes(title_text="")
 
-    return apply_pnp_theme(fig, title, subtitle, height=360)
+    return apply_pnp_theme(fig, title, subtitle, height=390, top_margin=115)
 
 
 def build_ranking_comparison_charts(

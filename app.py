@@ -26,7 +26,7 @@ from src.storytelling.annotations import (
     render_methodology_panel,
     render_regional_storytelling_summary,
 )
-from src.visualization.cards import render_kpi_row
+from src.visualization.cards import render_cycle_kpi_column, render_efficiency_kpi_card
 from src.visualization.composition import (
     build_regional_academic_index_chart,
     build_regional_completion_chart,
@@ -73,10 +73,10 @@ def main() -> None:
         unsafe_allow_html=True,
     )
 
-    # 1. Primeira visão do usuário: KPI geral de Evasão de Ciclo nos últimos 5 anos + faixa unificada de cartões
+    # 1. Primeira visão do usuário: coluna de KPIs largos (Evasão, Conclusão, Retenção)
     kpis_5y = get_overall_last_n_years_kpis(df, n_years=5)
     period_5y_label = f"{kpis_5y['start_year']}–{kpis_5y['end_year']}"
-    render_kpi_row(kpis_5y)
+    render_cycle_kpi_column(kpis_5y)
 
     render_methodology_panel()
     render_guided_questions_banner()
@@ -166,6 +166,7 @@ def main() -> None:
         build_regional_completion_chart(regional_df, nat_concl_reg, period_5y_label),
         use_container_width=True,
     )
+    render_efficiency_kpi_card(kpis_5y)
     st.plotly_chart(
         build_regional_academic_index_chart(regional_df, nat_efic_reg, period_5y_label),
         use_container_width=True,

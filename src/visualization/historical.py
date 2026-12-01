@@ -136,8 +136,8 @@ def build_historical_lines_chart(series_df: pd.DataFrame) -> go.Figure:
         fig,
         title="Evolução Histórica: Alunos Concluindo vs. Não Concluindo Ciclos",
         subtitle=(
-            "Série temporal em linhas com médias históricas de referência e destaque contextual "
-            "para a oscilação pandêmica de 2021–2022"
+            "Série em linhas com médias históricas de referência e destaque para a oscilação de 2021–2022"
         ),
-        height=430,
+        height=470,
+        top_margin=135,
     )
