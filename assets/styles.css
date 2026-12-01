@@ -1,0 +1,142 @@
+/* Tema visual inspirado na Plataforma Nilo Peçanha (Power BI) com melhorias de Gestalt */
+
+:root {
+    --pnp-blue: #155BCB;
+    --pnp-blue-dark: #0E449E;
+    --pnp-card-bg: #EDF5FF;
+    --pnp-card-border: #CFE2FF;
+    --pnp-panel-bg: #F4F6FA;
+    --pnp-coral: #D9483B;
+    --pnp-amber: #D97706;
+    --pnp-text: #1E293B;
+    --pnp-muted: #64748B;
+}
+
+.block-container {
+    padding-top: 1.5rem;
+    padding-bottom: 2.5rem;
+    max-width: 1280px;
+}
+
+/* Cabeçalho institucional */
+.pnp-header {
+    background: linear-gradient(90deg, #155BCB 0%, #1D6FE8 100%);
+    color: #FFFFFF;
+    padding: 1.25rem 1.5rem;
+    border-radius: 12px;
+    margin-bottom: 1.25rem;
+    box-shadow: 0 2px 8px rgba(21, 91, 203, 0.15);
+}
+
+.pnp-header-kicker {
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    opacity: 0.9;
+    margin-bottom: 0.25rem;
+}
+
+.pnp-header-title {
+    font-size: 1.6rem;
+    font-weight: 700;
+    margin: 0;
+    line-height: 1.25;
+}
+
+.pnp-header-subtitle {
+    font-size: 0.92rem;
+    opacity: 0.92;
+    margin-top: 0.35rem;
+}
+
+/* Cartões de KPI (Gestalt: Região Comum, Proximidade e Similaridade) */
+.pnp-kpi-card {
+    background-color: var(--pnp-card-bg);
+    border: 1px solid var(--pnp-card-border);
+    border-radius: 12px;
+    padding: 1rem 1.15rem;
+    height: 100%;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.pnp-kpi-card--hero {
+    border: 2px solid var(--pnp-blue);
+    box-shadow: 0 4px 12px rgba(21, 91, 203, 0.12);
+}
+
+.pnp-kpi-label {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--pnp-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 0.35rem;
+}
+
+.pnp-kpi-value {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--pnp-blue);
+    font-variant-numeric: tabular-nums;
+    line-height: 1.15;
+}
+
+.pnp-kpi-value--alert {
+    color: var(--pnp-coral);
+}
+
+.pnp-kpi-sub {
+    font-size: 0.82rem;
+    color: var(--pnp-text);
+    margin-top: 0.35rem;
+    font-variant-numeric: tabular-nums;
+}
+
+/* Espaço reservado para filtros futuros */
+.pnp-filter-placeholder {
+    background-color: #F8FAFC;
+    border: 1.5px dashed #94A3B8;
+    border-radius: 10px;
+    padding: 0.75rem 1rem;
+    margin: 0.5rem 0 1rem 0;
+    color: #475569;
+    font-size: 0.86rem;
+}
+
+.pnp-filter-placeholder strong {
+    color: var(--pnp-blue);
+}
+
+/* Caixas de Storytelling */
+.pnp-story-box {
+    background-color: var(--pnp-panel-bg);
+    border-left: 4px solid var(--pnp-blue);
+    border-radius: 0 10px 10px 0;
+    padding: 1rem 1.25rem;
+    margin-top: 0.75rem;
+    margin-bottom: 1.25rem;
+    color: var(--pnp-text);
+    line-height: 1.55;
+}
+
+.pnp-story-box h4 {
+    margin-top: 0;
+    margin-bottom: 0.45rem;
+    color: var(--pnp-blue-dark);
+    font-size: 1rem;
+}
+
+.pnp-section-title {
+    font-size: 1.18rem;
+    font-weight: 700;
+    color: var(--pnp-text);
+    margin-top: 1.25rem;
+    margin-bottom: 0.25rem;
+}
+
+.pnp-section-caption {
+    font-size: 0.88rem;
+    color: var(--pnp-muted);
+    margin-bottom: 0.75rem;
+}
