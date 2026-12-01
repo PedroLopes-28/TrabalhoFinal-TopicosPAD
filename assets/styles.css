@@ -1,0 +1,218 @@
+/* Tema visual inspirado na Plataforma Nilo Peçanha (Power BI) com melhorias de Gestalt */
+
+:root {
+    --pnp-blue: #155BCB;
+    --pnp-blue-dark: #0E449E;
+    --pnp-card-bg: #EDF5FF;
+    --pnp-card-border: #CFE2FF;
+    --pnp-panel-bg: #F4F6FA;
+    --pnp-coral: #D9483B;
+    --pnp-amber: #D97706;
+    --pnp-text: #1E293B;
+    --pnp-muted: #64748B;
+}
+
+/* Remove a barra superior branca padrão do Streamlit */
+header[data-testid="stHeader"],
+div[data-testid="stToolbar"],
+div[data-testid="stDecoration"] {
+    display: none !important;
+}
+
+.block-container {
+    padding-top: 1.25rem;
+    padding-bottom: 2.5rem;
+    max-width: 1280px;
+}
+
+/* Cabeçalho institucional */
+.pnp-header {
+    background: linear-gradient(90deg, #155BCB 0%, #1D6FE8 100%);
+    color: #FFFFFF;
+    padding: 1.25rem 1.5rem;
+    border-radius: 12px;
+    margin-bottom: 1.25rem;
+    box-shadow: 0 2px 8px rgba(21, 91, 203, 0.15);
+}
+
+.pnp-header-kicker {
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    opacity: 0.9;
+    margin-bottom: 0.25rem;
+}
+
+.pnp-header-title {
+    font-size: 1.6rem;
+    font-weight: 700;
+    margin: 0;
+    line-height: 1.25;
+}
+
+.pnp-header-subtitle {
+    font-size: 0.92rem;
+    opacity: 0.92;
+    margin-top: 0.35rem;
+}
+
+/* Cartões de KPI em coluna única larga (uma linha sem quebra, seguindo Gestalt) */
+.pnp-kpi-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+    margin-bottom: 1rem;
+}
+
+.pnp-kpi-card {
+    background-color: var(--pnp-card-bg);
+    border: 1px solid var(--pnp-card-border);
+    border-radius: 12px;
+    padding: 0.85rem 1.35rem;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.25rem;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    margin-bottom: 0.5rem;
+}
+
+.pnp-kpi-card--hero {
+    border: 2px solid var(--pnp-blue);
+    box-shadow: 0 4px 12px rgba(21, 91, 203, 0.12);
+}
+
+.pnp-kpi-card--narrative {
+    flex-wrap: wrap;
+    overflow-x: visible;
+    padding: 1.25rem 1.5rem;
+}
+
+.pnp-kpi-main {
+    display: flex;
+    align-items: baseline;
+    gap: 0.9rem;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.pnp-kpi-label {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--pnp-text);
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    white-space: nowrap;
+    margin: 0;
+}
+
+.pnp-kpi-value {
+    font-size: 1.65rem;
+    font-weight: 700;
+    color: var(--pnp-blue);
+    font-variant-numeric: tabular-nums;
+    line-height: 1;
+    white-space: nowrap;
+}
+
+.pnp-kpi-value--alert {
+    color: var(--pnp-coral);
+}
+
+.pnp-kpi-sub {
+    font-size: 0.88rem;
+    color: var(--pnp-muted);
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+    margin: 0;
+    text-align: right;
+}
+
+.pnp-kpi-sentence {
+    font-size: 1.45rem;
+    font-weight: 600;
+    line-height: 1.45;
+    color: var(--pnp-text);
+    white-space: normal;
+    font-variant-numeric: tabular-nums;
+    margin: 0;
+}
+
+.pnp-kpi-sentence--secondary {
+    font-size: 1.2rem;
+    font-weight: 600;
+    line-height: 1.45;
+}
+
+.pnp-kpi-inline-val {
+    font-size: 1.85rem;
+    font-weight: 800;
+    color: var(--pnp-blue);
+    margin: 0 0.25rem;
+}
+
+.pnp-kpi-inline-val--secondary {
+    font-size: 1.5rem;
+}
+
+.pnp-kpi-inline-val--alert {
+    color: var(--pnp-coral);
+}
+
+/* Espaço reservado para filtros futuros */
+.pnp-filter-placeholder {
+    background-color: #F8FAFC;
+    border: 1.5px dashed #94A3B8;
+    border-radius: 10px;
+    padding: 0.75rem 1rem;
+    margin: 0.5rem 0 1rem 0;
+    color: #475569;
+    font-size: 0.86rem;
+}
+
+.pnp-filter-placeholder strong {
+    color: var(--pnp-blue);
+}
+
+/* Caixas de Storytelling */
+.pnp-story-box {
+    background-color: var(--pnp-panel-bg);
+    border-left: 4px solid var(--pnp-blue);
+    border-radius: 0 10px 10px 0;
+    padding: 1rem 1.25rem;
+    margin-top: 0.75rem;
+    margin-bottom: 1.25rem;
+    color: var(--pnp-text);
+    line-height: 1.55;
+}
+
+.pnp-story-box h4 {
+    margin-top: 0;
+    margin-bottom: 0.45rem;
+    color: var(--pnp-blue-dark);
+    font-size: 1rem;
+}
+
+.pnp-section-title {
+    font-size: 1.18rem;
+    font-weight: 700;
+    color: var(--pnp-text);
+    margin-top: 1.5rem;
+    margin-bottom: 0.25rem;
+}
+
+.pnp-section-caption {
+    font-size: 0.88rem;
+    color: var(--pnp-muted);
+    margin-bottom: 1.25rem;
+}
+
+/* Espaçamento superior dos gráficos para separação visual dos textos */
+div[data-testid="stPlotlyChart"] {
+    padding-top: 1.25rem;
+    margin-top: 0.5rem;
+    margin-bottom: 1rem;
+}
