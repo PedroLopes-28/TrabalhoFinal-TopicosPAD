@@ -32,7 +32,7 @@ def render_guided_questions_banner() -> None:
         """
         <div class="pnp-story-box">
             <h4>Perguntas norteadoras da análise (Gestores, Pesquisadores e MEC/TCU)</h4>
-            • Qual a parcela de estudantes em ciclo que tem <b>evadido nos últimos 5 anos</b> e como a <b>não conclusão</b> evoluiu frente às conclusões desde 2017?<br>
+            • Qual a parcela de estudantes em ciclo que tem <b>evadido nos últimos anos</b> e como a <b>não conclusão</b> evoluiu frente às conclusões desde 2017?<br>
             • Como o choque da pandemia de <b>COVID-19 (2021–2022)</b> alterou a retenção e a conclusão de ciclos?<br>
             • Quais instituições lideram e quais enfrentam maior gargalo na <b>conclusão de ciclo</b>?<br>
             • Quais <b>eixos regionais</b> concentram os maiores e menores desempenhos em conclusão e eficiência acadêmica?
@@ -83,7 +83,7 @@ def render_regional_storytelling_summary(
         <div class="pnp-story-box">
             <h4>Síntese Comparativa por Eixo (Região Geográfica — {period_label})</h4>
             <p>
-                Nos últimos 5 anos ({period_label}), o eixo regional com <b>maior taxa de conclusão de ciclo</b> foi a região
+                No recorte analisado (<b>{period_label}</b>), o eixo regional com <b>maior taxa de conclusão de ciclo</b> foi a região
                 <b>{max_concl_reg} ({max_concl_val})</b>, enquanto a região com <b>menor taxa de conclusão de ciclo</b>
                 foi o <b>{min_concl_reg} ({min_concl_val})</b> — uma diferença de <b>{amp_concl} pontos percentuais</b>.
             </p>
